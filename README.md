@@ -66,13 +66,13 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="175" src="assets/github-stats.svg?h=056a12a7" alt="GitHub stats: stars earned, commits, pull requests, issues and public repositories">
+  <img height="175" src="assets/github-stats.svg?h=ffe71219" alt="GitHub stats: stars earned, commits, pull requests, issues and public repositories">
   <img height="175" src="assets/top-langs.svg?h=4e477b81" alt="Most used languages across my public repositories">
 </p>
 
 <!-- streak-card:start -->
 <p align="center">
-  <img height="175" src="assets/streak.svg?h=a8cf90be" alt="Contribution streak: total contributions, current streak and longest streak">
+  <img height="175" src="assets/streak.svg?h=4f9873fb" alt="Contribution streak: total contributions, current streak and longest streak">
 </p>
 <!-- streak-card:end -->
 
